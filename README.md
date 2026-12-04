@@ -101,7 +101,7 @@ Otros        ⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 ## 🌐 Conéctate Conmigo
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-eusebio.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)]([https://eusebio.dev](https://miportafolio-3de0c.web.app/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-eusebio.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://miportafolio-3de0c.web.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-jos%C3%A9-eusebi-rodriguez-a6aaa8278/)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AresNative)
 [![Email](https://img.shields.io/badge/Email-juanerpg@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juanerpg@gmail.com)
